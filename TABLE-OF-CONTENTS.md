@@ -1,24 +1,24 @@
 
 # 1. DESCRIPTION
- ### 1.1 Code Repository
+ ## 1.1 Code Repository
 
 [Code Repository](https://github.com/Ash1sh7/FacebookExercise/tree/main/Project1)
 
- ### 1.2 Project Proposal
+ ## 1.2 Project Proposal
 
 [Project Proposal](https://github.com/Ash1sh7/FacebookExercise/blob/main/Project1/Project%201%20Proposal.pdf)
 
- ### 1.3 Mock up Interface
+ ## 1.3 Mock up Interface
 
 [Mock Up Interface](https://github.com/Ash1sh7/FacebookExercise/blob/main/Project1/Mock_up_interface.png)
 
-### 1.4 Java Classes
+## 1.4 Java Classes
 
 1.4.1 DetectProperties.Java - This class performs the following task: 1) Invokes Cloud vision API and fetch the Dominant Colors for the images retrieved from Facebook. 2) Store and retrieve image_ID, image_URL, and the labels to/from the Datastore.
 
 1.4.2 Upload.Java - This class performs the following task: 1) Invokes Cloud vision API and fetch the labels for the images uploaded to blobstore from Desktop. 2) Store and retrieve image_ID, image_URL, and the labels to/from the Datastore.
 
-### 1.5 JSP Files
+## 1.5 JSP Files
 
 1.5.1 Home.JSP -
 
@@ -32,7 +32,48 @@
 
 1. Provide an option to share the image along with the labels converted as hashtags to Facebook.
 
+# 2. Demonstration of Application :-
 
+## 2.1 Home Page of the Application:
+
+
+## 2.2 Choose an Image from Facebook:
+
+2.2.1 Click on "Choose from Facebook" and then the user can log in to their Facebook account
+
+2.2.2 After log in to Facebook, User can see their name "Continue as 'Your Username'"
+
+2.2.3 Click on the "Continue as 'Your Username' button, it will redirect to the next page. In that page, user can see all the images they are having in their account. Also, the user can choose an image to merge similar Dominant color image . Also, the user currently has 10 images. The same will be displayed on the Application when I click "countinue as 'username'
+
+2.2.4 User can select any photo for processing the labels
+
+2.2.5 After choosing the image when the user clicks on the image, the image will be sent to Google Cloud vision API to generate Dominant colors along with scores. Whichever color return a score of more than 75% will be sent to Google Datastore along with ImageID and ImageUrl. 
+
+2.2.7 Retrieve the same information from the datastore and display it on the browser.
+
+### 2.3 Upload an Image from Desktop:
+
+2.3.1 Here, Users can choose either from Desktop or from Facebook. In this example, I chose an image "images" from desktop
+
+2.3.2 Google Cloud vision API process the image and Detect Properties to get dominant colors, and colors that have got more than 75% will be sent to Google Datastore with image_id and image_url
+
+# 3. GAE issues and GAE Datastore:
+
+### Issues or modifications made:
+
+Here are the snapshots of all the entities in the GAE dashboard and datastore:
+
+### data is stored and retrieved using GAE datastore:
+
+Properties: Name/ID-this is the Key that datastore creates to identify each entities. colors - This holds a JSON String that contains the dominant color data we get back from the Google Vision API. The data property in JSON is an array of Object that holds the values of RGB and the score/percentage of that color in the picture. fb_image_id - this is the id for the current photo. image_url - this is a URL of the image source. user_id - this is the facebook id of who owns this photo.
+
+## 3.1 Google App Engine:
+
+Screenshot showing app usage on the google app engine:
+
+
+# 4.Code:
+[Github Code repository path](https://github.com/Ash1sh7/FacebookExercise/tree/main/Project1)
 
 
 
