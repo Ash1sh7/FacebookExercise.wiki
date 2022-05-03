@@ -15,10 +15,8 @@ CS651 | Web systems
 * Description
 * Demonstration of Application working
 * GAE issues and GAE Datastore
-* JAVA code Documentation
 * Code
-* YouTube
-* Analytics Report
+
 
 
 
