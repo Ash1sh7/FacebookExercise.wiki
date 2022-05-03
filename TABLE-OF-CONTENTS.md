@@ -107,6 +107,8 @@ Screenshot showing app usage on the google app engine:
 
 # 6.Report:
 
+## Google Analytics:
+
 ### metric 1- provide a graphs/plots/visualizations:
 
 ![](https://github.com/Ash1sh7/FacebookExercise/blob/main/Project1/report1.png)
