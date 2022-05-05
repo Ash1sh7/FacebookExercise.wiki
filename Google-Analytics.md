@@ -21,7 +21,7 @@ be processed. Not all browsers allow javascript code to run.
 
 ![https://github.com/Ash1sh7/FacebookExercise/blob/main/Project1/GA3.png](https://github.com/Ash1sh7/FacebookExercise/blob/main/Project1/GA3.png)
 
-### nterpret the metric's trend: 
+### Interpret the metric's trend: 
 This metric gives you an overview of how engaged your users are. It includes details such page page view, scroll, session start, and user engagement. By lingering over the general data and the percentage count, it also displays some more information.
 
 ### limitation: 
