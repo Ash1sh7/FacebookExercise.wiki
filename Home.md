@@ -3,10 +3,17 @@ Welcome to the FacebookExercise wiki!
 Group 2
 
 ## MEMBERS
-* Aashish Rao Gottimukkula
-* Wenjin Su
-* Samanvitha Mudi
-* Shiva Nadiminti
+
+
+Shiva Kumar Nadiminti : fo6369
+
+Aashish Rao Gottimukkula: wt7195
+
+Wenjin Su : tb7569
+
+Shiva Kumar Nadiminti : fo6369
+
+Samanvitha mudi: za4122
 
 ## COURSE
 CS651 | Web systems
