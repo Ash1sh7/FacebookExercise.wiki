@@ -5,7 +5,6 @@ Group 2
 ## MEMBERS
 
 
-Shiva Kumar Nadiminti : fo6369
 
 Aashish Rao Gottimukkula: wt7195
 
