@@ -4,7 +4,9 @@ Group 2
 
 ## MEMBERS
 
+Link to View Project
 
+https://detectingcolors.appspot.com
 
 Aashish Rao Gottimukkula: wt7195
 
