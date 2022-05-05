@@ -2,11 +2,12 @@ Welcome to the FacebookExercise wiki!
 ## GROUP
 Group 2
 
-## MEMBERS
-
-Link to View Project
+## Link to View Project
 
 https://detectingcolors.appspot.com
+
+
+## MEMBERS
 
 Aashish Rao Gottimukkula: wt7195
 
