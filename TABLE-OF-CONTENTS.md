@@ -37,6 +37,10 @@
 
 1. Provide an option to share the image along with the colors to Facebook.
 
+History of Commits
+
+![](https://github.com/Ash1sh7/FacebookExercise/blob/main/com.png)
+
 # 2. Demonstration of Application :-
 
 ## 2.1 Home Page of the Application:
@@ -80,12 +84,16 @@
 
 # 3. GAE issues and GAE Datastore:
 
+### Issues or modifications made:
+
+We have one issue. If a new image is uploaded then it display the dominant color image and the RGB Values. But when an image which is already present in the datastore is given then it display only RGB values. (It doesn't display the image which has dominant color)
+
+Here are the snapshots of all the entities in the GAE dashboard and datastore:
+
+
 ![](https://github.com/Ash1sh7/FacebookExercise/blob/main/datastore.png)
 ![](https://github.com/Ash1sh7/FacebookExercise/blob/main/datastore1.png)
 
-### Issues or modifications made:
-
-Here are the snapshots of all the entities in the GAE dashboard and datastore:
 
 ### data is stored and retrieved using GAE datastore:
 
@@ -96,6 +104,8 @@ Properties: Name/ID-this is the Key that datastore creates to identify each enti
 Screenshot showing app usage on the google app engine:
 ![](https://github.com/Ash1sh7/FacebookExercise/blob/main/appengine.png)
 
+![](https://github.com/Ash1sh7/FacebookExercise/blob/main/instances.png)
+
 
 
 
@@ -104,8 +114,11 @@ Screenshot showing app usage on the google app engine:
 # 4.Code:
 [Github Code repository path](https://github.com/Ash1sh7/FacebookExercise/tree/main/Project1)
 
+# 5.Java Docs:
 
-# 5.Developers.Facebook:
+[http://csweb01.csueastbay.edu/~dr3929/doc/com/exercisefb/package-summary.html](http://csweb01.csueastbay.edu/~dr3929/doc/com/exercisefb/package-summary.html)
+
+# 6.Developers.Facebook:
 
 ![](https://github.com/Ash1sh7/FacebookExercise/blob/main/Project1/2.jpeg)
 
@@ -115,7 +128,7 @@ Screenshot showing app usage on the google app engine:
 
 ![](https://github.com/Ash1sh7/FacebookExercise/blob/main/Project1/WhatsApp%20Image%202022-05-02%20at%2010.30.42%20PM.jpeg)
 
-# 6.Report:
+# 7.Report:
 
 ## Google Analytics:
 
@@ -134,3 +147,11 @@ be processed. Not all browsers allow javascript code to run.
 ### metric 2- provide a graphs/plots/visualizations:
 
 ![](https://github.com/Ash1sh7/FacebookExercise/blob/main/Project1/report2.png)
+
+### metric 3- Different Events and their count
+
+![](https://github.com/Ash1sh7/FacebookExercise/blob/main/Project1/GA3.png)
+
+### metric 4- provide a Graph for user_engagement
+
+![](https://github.com/Ash1sh7/FacebookExercise/blob/main/Project1/GA4.png)
