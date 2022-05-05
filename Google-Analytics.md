@@ -16,3 +16,11 @@ be processed. Not all browsers allow javascript code to run.
 ### metric 2- provide a graphs/plots/visualizations:
 
 ![](https://github.com/Ash1sh7/FacebookExercise/blob/main/Project1/report2.png)
+
+### metric 3- provide Event names and their Count:
+
+![https://github.com/Ash1sh7/FacebookExercise/blob/main/Project1/GA3.png](https://github.com/Ash1sh7/FacebookExercise/blob/main/Project1/GA3.png)
+
+### metric 4- provide a graphs for user engagement:
+
+![](https://github.com/Ash1sh7/FacebookExercise/blob/main/Project1/GA4.png)
