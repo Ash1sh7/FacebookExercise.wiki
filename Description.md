@@ -33,3 +33,7 @@
 1.  Display the response from the servlet containing the image and the corresponding Dominant Colors from CloudVision.
 
 1. Provide an option to share the image along with the labels converted as hashtags to Facebook.
+
+## History of commit:
+
+![](https://github.com/Ash1sh7/FacebookExercise/blob/main/com.png)
