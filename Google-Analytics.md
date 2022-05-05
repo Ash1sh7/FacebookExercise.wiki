@@ -21,6 +21,10 @@ be processed. Not all browsers allow javascript code to run.
 
 ![https://github.com/Ash1sh7/FacebookExercise/blob/main/Project1/GA3.png](https://github.com/Ash1sh7/FacebookExercise/blob/main/Project1/GA3.png)
 
+nterpret the metric's trend: This metric gives you an overview of how engaged your users are. It includes details such page page view, scroll, session start, and user engagement. By lingering over the general data and the percentage count, it also displays some more information.
+
+limitation: The analyzer is unable to obtain information on each individual page since this metric only shows time spent on a generic page rather than how much time was spent on a specific page.
+
 ### metric 4- provide a graphs for user engagement:
 
 ![](https://github.com/Ash1sh7/FacebookExercise/blob/main/Project1/GA4.png)
