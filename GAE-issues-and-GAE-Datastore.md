@@ -7,7 +7,7 @@ We had one issue. If the uploaded image is not present in the datastore it sends
 
 ## Here are the snapshots of all the entities in the GAE dashboard and datastore:
 
-![](https://github.com/Ash1sh7/FacebookExercise/blob/main/Project1/Datastore.png)
+![](https://github.com/Ash1sh7/FacebookExercise/blob/main/datastore.png)
 ![](https://github.com/Ash1sh7/FacebookExercise/blob/main/datastore1.png)
 
 ### data is stored and retrieved using GAE datastore:
@@ -18,4 +18,5 @@ Properties: Name/ID-this is the Key that datastore creates to identify each enti
 
 Screenshot showing app usage on the google app engine:
 
-![](https://github.com/Ash1sh7/FacebookExercise/blob/main/Project1/GAE%20Dashboard.png)
+![](https://github.com/Ash1sh7/FacebookExercise/blob/main/appengine.png)
+![](https://github.com/Ash1sh7/FacebookExercise/blob/main/instances.png)
