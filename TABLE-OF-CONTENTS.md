@@ -118,15 +118,7 @@ Screenshot showing app usage on the google app engine:
 
 [http://csweb01.csueastbay.edu/~dr3929/doc/com/exercisefb/package-summary.html](http://csweb01.csueastbay.edu/~dr3929/doc/com/exercisefb/package-summary.html)
 
-# 6.Developers.Facebook:
-
-![](https://github.com/Ash1sh7/FacebookExercise/blob/main/Project1/2.jpeg)
-
-![](https://github.com/Ash1sh7/FacebookExercise/blob/main/Project1/3.jpeg)
-
-![](https://github.com/Ash1sh7/FacebookExercise/blob/main/Project1/4.jpeg)
-
-![](https://github.com/Ash1sh7/FacebookExercise/blob/main/Project1/WhatsApp%20Image%202022-05-02%20at%2010.30.42%20PM.jpeg)
+# 6. YouTube URL : 
 
 # 7.Report:
 
