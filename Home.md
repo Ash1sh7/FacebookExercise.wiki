@@ -18,10 +18,13 @@ Samanvitha mudi: za4122
 CS651 | Web systems
 
 ## TABLE OF CONTENTS
-* Description
-* Demonstration of Application working
-* GAE issues and GAE Datastore
-* Code
+1. Description
+1. Demonstration of Application working
+1. GAE issues and GAE Datastore
+1. Code
+1. java Docs
+1. YouTube URL
+1. Google Analytics
 
 
 
